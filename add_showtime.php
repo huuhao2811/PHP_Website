@@ -1,8 +1,7 @@
 <?php
 $page_css = "css/add_showtime.css";
-include 'header.php';
 require 'config/database.php';
-
+session_start();
 if (!isset($_SESSION['user']) || $_SESSION['user']['role_id'] != 2) {
     header("Location: index.php");
     exit;
@@ -66,6 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $error = $response['message'] ?? "Failed to add showtime.";
     }
 }
+include 'header.php';
 ?>
 
 <main>

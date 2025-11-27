@@ -1,8 +1,7 @@
 <?php
 $page_css = "css/create_movie.css";
 require 'config/database.php';
-include 'header.php';
-
+session_start();
 if (!isset($_SESSION['user']) || $_SESSION['user']['role_id'] != 2) {
     header("Location: index.php");
     exit;
@@ -35,6 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     header("Location: movies.php");
     exit;
 }
+include 'header.php';
 ?>
 
 <main>

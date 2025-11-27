@@ -1,5 +1,5 @@
 <?php
-session_start(); 
+session_start();
 
 if (!isset($_SESSION['user'])) {
     header("Location: signin.php");
@@ -30,6 +30,7 @@ $pageDescription = "Watch '{$movie['title']}' directed by {$movie['director']} (
 
 $image = !empty($movie['image']) ? $movie['image'] : 'images/batman.webp';
 ?>
+
 <head>
     <meta name="description" content="<?= htmlspecialchars($pageDescription) ?>">
 </head>
@@ -90,6 +91,14 @@ $image = !empty($movie['image']) ? $movie['image'] : 'images/batman.webp';
                 <div class="add-showtime">
                     <a class="btn back-btn" href="add_showtime.php?movie_id=<?= $movie_id ?>&duration=<?= $movie['duration_minutes'] ?>">
                         + Add Showtime
+                    </a>
+                </div>
+            <?php endif; ?>
+            <?php if (isset($_SESSION['user']) && $_SESSION['user']['role_id'] == 2): ?>
+                <div class="delete-movie">
+                    <a class="btn delete-btn" href="api/delete_movie.php?movie_id=<?= $movie_id ?>"
+                        onclick="return confirm('Are you sure you want to delete this movie?');">
+                        Delete Movie
                     </a>
                 </div>
             <?php endif; ?>
