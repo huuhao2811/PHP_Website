@@ -1,0 +1,58 @@
+.breadcrumb {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: #e63928; 
+    transition: color 0.2s;
+}
+.category-filter {
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+.category-filter label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.category-filter select {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ff6600; 
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff; 
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.category-filter select:hover {
+    border-color: #ff9900; 
+}
+
+.category-filter select:focus {
+    border-color: #ffcc00; 
+    box-shadow: 0 0 5px #ffcc00;
+}
+
+.btn.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #009345;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn.back-btn:hover {
+    background-color: #007234;
+}

@@ -1,0 +1,140 @@
+body {
+    background-color: #000; 
+    color: #fff; 
+    font-family: Arial, sans-serif;
+}
+
+.movie-detail {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.movie-image {
+    flex: 1 1 300px;
+    max-width: 350px;
+}
+
+.movie-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(255,255,255,0.2); 
+}
+
+.movie-info {
+    flex: 2 1 500px;
+}
+
+.movie-info h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #e63928;
+}
+
+.movie-info p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #ddd; 
+}
+
+.movie-info .description {
+    margin-top: 15px;
+    font-style: italic;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.btn.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #009345;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn.back-btn:hover {
+    background-color: #007234;
+}
+
+.showtimes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.showtime-card {
+    border: 2px solid #e63928;
+    padding: 12px;
+    border-radius: 8px;
+    width: 250px;
+    background-color: #111; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.showtime-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 147, 69, 0.5);
+}
+
+.showtime-card p {
+    margin: 5px 0;
+    color: #ccc;
+}
+
+.showtime-card .book-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 12px;
+    background-color: #e63928;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.showtime-card .book-btn:hover {
+    background-color: #e63928;
+}
+
+.showtime-card .map-link {
+    color: #e63928;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.showtime-card {
+    position: relative; 
+    background-color: #2b2b2b;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.3);
+    color: #f5f5f5;
+}
+
+.delete-showtime {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    color: #ff4500;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #1e1e1e;
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 14px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.delete-showtime:hover {
+    background-color: #ff4500;
+    color: #fff;
+}
